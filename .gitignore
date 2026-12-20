@@ -3,7 +3,8 @@
 .ruff_cache/
 __pycache__/
 *.pyc
-/data/
+/data/*
+!/data/.gitkeep
 /output*/
 *.csv
 *.csv.gz
